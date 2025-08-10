@@ -1,0 +1,16 @@
+
+{
+  "database": {
+    "host": "remote-db.example.com",
+    "port": 3306,
+    "username": "remote_user",
+    "password": "remote_password123",
+    "database": "remote_application_db",
+    "socketPath": "",
+    "maxConnections": 25,
+    "dataDir": "/var/lib/mysql",
+    "logDir": "/var/log/mysql",
+    "enableSSL": true
+  }
+}
+

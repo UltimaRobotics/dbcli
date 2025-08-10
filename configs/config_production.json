@@ -1,0 +1,16 @@
+
+{
+  "database": {
+    "host": "prod-mysql-server",
+    "port": 3306,
+    "username": "dbadmin",
+    "password": "secure_production_password",
+    "database": "production_db",
+    "socketPath": "",
+    "maxConnections": 50,
+    "dataDir": "/opt/mysql/data",
+    "logDir": "/var/log/mysql",
+    "enableSSL": true
+  }
+}
+

@@ -1,0 +1,16 @@
+
+{
+  "database": {
+    "host": "localhost",
+    "port": 3306,
+    "username": "root",
+    "password": "tLFGGZFRJ0Y5ASwX",
+    "database": "testdb",
+    "socketPath": "/var/run/mysqld/mysqld.sock",
+    "maxConnections": 10,
+    "dataDir": "/var/lib/mysql",
+    "logDir": "/var/log/mysql",
+    "enableSSL": false
+  }
+}
+

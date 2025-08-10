@@ -1,0 +1,16 @@
+
+{
+  "database": {
+    "host": "127.0.0.1",
+    "port": 3306,
+    "username": "developer",
+    "password": "dev123",
+    "database": "development_db",
+    "socketPath": "/tmp/mysql.sock",
+    "maxConnections": 5,
+    "dataDir": "/usr/local/var/mysql",
+    "logDir": "/usr/local/var/log",
+    "enableSSL": false
+  }
+}
+
